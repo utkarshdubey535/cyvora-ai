@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CYVORA AI
 
 ### AI-Powered Cloud Threat Detection & Digital Investigation Platform
@@ -97,3 +98,7 @@ Sarla Birla University, Ranchi
 ---
 
 **CYVORA AI — Intelligence That Protects.**
+=======
+# cyvora-ai
+AI-powered cybersecurity and cloud threat investigation platform
+>>>>>>> 2deb63e2b6f948fcc411c4a35dd45051756b6ad7

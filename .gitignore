@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+coverage/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Security credentials
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Logs and local data
+*.log
+data/raw/
+uploads/
